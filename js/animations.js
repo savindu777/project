@@ -202,8 +202,8 @@ class AnimationManager {
     setupTypewriterEffect() {
         const texts = [
             "Full Stack Developer",
-            "UI/UX Enthusiast", 
-            "Open Source Contributor",
+            "Data Scientist", 
+            "AI/ML Engineer",
             "Problem Solver"
         ];
         
